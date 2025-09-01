@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+body {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to bottom right, #e0eafc, #cfdef3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.7); 
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: transform 0.3s ease;
+}
+.container:hover {
+  transform: scale(1.01);
+}
+.input {
+  display: flex;
+  height: 45px;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  margin-bottom: 25px;
+  background-color: #f5f5f5;
+}
+input {
+  flex: 1;
+  border: none;
+  padding: 0 15px;
+  font-size: 16px;
+  outline: none;
+  background: transparent;
+  color: #333;
+}
+input::placeholder {
+  color: #aaa;
+}
+.btn {
+  background-color: #4b4bea;
+  color: white;
+  border: none;
+  width: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #3333cc;
+}
+.body {
+  text-align: center;
+}
+.body img {
+  width: 163px;
+  height: 152px;
+  margin-bottom: 10px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+.body-info {
+  margin-top: 10px;
+}
+.temperature {
+  font-size: 36px;
+  font-weight: bold;
+  color: #222;
+}
+.description {
+  font-size: 18px;
+  color: #666;
+  margin-top: 5px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.humidity,
+.wind {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f5f5f5;
+  padding: 12px 15px;
+  border-radius: 12px;
+  width: 48%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.07);
+  transition: transform 0.2s ease;
+}
+.humidity:hover,
+.wind:hover {
+  transform: translateY(-3px);
+}
+.footer i {
+  font-size: 22px;
+  color: #4b4bea;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #444;
+}
+.text span {
+  font-size: 15px;
+  font-weight: bold;
+  color: #222;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
