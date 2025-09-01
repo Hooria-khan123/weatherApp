@@ -56,3 +56,12 @@ button.addEventListener("click", () => {
     checkWeather(city);
   }
 });
+
+inputBox.addEventListener("keypress", (e) => {
+  if (e.key === "Enter") {
+    const city = inputBox.value.trim();
+    if (city !== "") {
+      checkWeather(city);
+    }
+  }
+});
